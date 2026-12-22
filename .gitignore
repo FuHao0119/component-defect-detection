@@ -1,0 +1,25 @@
+# 毕业设计文档与本地数据集（不上传至远程仓库）
+documents/
+datasets/
+
+# Python 运行缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# 编辑器与系统临时文件
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
